@@ -1,0 +1,21 @@
+{
+ "threshold": 0.11326139238072654,
+ "n_cal_blockpos": 228,
+ "n_cal_blockneg": 3946,
+ "domain_auc_heldout_all": 0.9998965047419287,
+ "ess_cal_blockpos_all": 8.876334716984633,
+ "ess_cal_blockneg_all": 3.255842136991824,
+ "domain_auc_heldout_clin": 0.999870249580253,
+ "ess_cal_blockpos_clin": 1.4578469460496755,
+ "ess_cal_blockneg_clin": 10.485106668227706,
+ "ess_cal_blockpos_all-ess": 55.651910186527275,
+ "ess_cal_blockneg_all-ess": 1080.840891946937,
+ "ess_cal_blockpos_clin-ess": 39.70457454295438,
+ "ess_cal_blockneg_clin-ess": 1101.309437704116,
+ "tag": "gru_B2A_s1",
+ "model": "gru",
+ "direction": "B2A",
+ "seed": 1,
+ "lambda_all": 0.32999999999999996,
+ "lambda_clin": 0.33999999999999997
+}

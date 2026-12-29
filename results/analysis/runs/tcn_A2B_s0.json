@@ -1,0 +1,21 @@
+{
+ "threshold": 0.06567444950342179,
+ "n_cal_blockpos": 358,
+ "n_cal_blockneg": 4019,
+ "domain_auc_heldout_all": 0.999918254846652,
+ "ess_cal_blockpos_all": 2.1581321345679063,
+ "ess_cal_blockneg_all": 21.184717276503072,
+ "domain_auc_heldout_clin": 0.9998866875723561,
+ "ess_cal_blockpos_clin": 7.439492093539034,
+ "ess_cal_blockneg_clin": 15.160257885646267,
+ "ess_cal_blockpos_all-ess": 137.36475549593453,
+ "ess_cal_blockneg_all-ess": 965.6798437875583,
+ "ess_cal_blockpos_clin-ess": 146.26771686808067,
+ "ess_cal_blockneg_clin-ess": 951.2403240026055,
+ "tag": "tcn_A2B_s0",
+ "model": "tcn",
+ "direction": "A2B",
+ "seed": 0,
+ "lambda_all": 0.29000000000000004,
+ "lambda_clin": 0.29999999999999993
+}

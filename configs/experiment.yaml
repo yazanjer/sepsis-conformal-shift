@@ -1,0 +1,12 @@
+# Settings used by src/sepsiscp (mirrors constants in code; edit the code to change them)
+data: PhysioNet/CinC Challenge 2019, training_setA (hospital A), training_setB (hospital B)
+label: SepsisLabel (challenge convention: positive from t_sepsis - 6 h)
+source_split: {train: 0.55, val: 0.10, cal: 0.20, test: 0.15}   # patient-level, stratified by sepsis
+target_split: {adapt_unlabelled: 0.50, test: 0.50}               # patient-level, stratified
+alphas: [0.05, 0.10, 0.20]
+aci_gamma: 0.005
+features: carried-forward values, time since last measurement, measurement rate, 6 h rolling vital statistics, 3 ratios, demographics (151)
+lgbm: {learning_rate: 0.05, num_leaves: 63, min_child_samples: 200, subsample: 0.8, colsample_bytree: 0.6, early_stopping: 100}
+seq_models: {gru: "2x64, input projection", tcn: "5 dilated causal blocks, 64 ch, RF 63 h", epochs: 30, patience: 5, batch: 64, lr: 1e-3, pos_weight: 5}
+domain_classifier: {lgbm_trees: 300, num_leaves: 31, max_rows_per_domain: 300000, variants: [all features, clinical values only]}
+seeds: {lgbm: 0-9, gru: 0-4, tcn: 0-4}
